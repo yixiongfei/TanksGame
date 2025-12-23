@@ -1,0 +1,21 @@
+html, body, #root {
+    width: 100%;
+    height: 100%;
+    margin: 0;
+}
+
+/* 全局背景设为纯黑，保证页面外的区域为黑色 */
+html, body {
+    background: #000;
+    color: #e6eef8;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+#root {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: transparent; /* 保持 card 的视觉样式不被覆盖 */
+}

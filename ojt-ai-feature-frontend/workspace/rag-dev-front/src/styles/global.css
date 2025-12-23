@@ -1,0 +1,53 @@
+/* Reset */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html,
+body,
+#root {
+    width: 100%;
+    height: 100%;
+}
+
+/* Body */
+body {
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+    Roboto, Helvetica, Arial, sans-serif;
+    background: #f2f2f2;
+    color: #222;
+}
+
+/* Center App */
+#root {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Canvas */
+canvas {
+    background: #fff;
+    border: 2px solid #333;
+    image-rendering: pixelated;
+    outline: none;
+}
+
+/* Disable text selection for game */
+canvas,
+body {
+    user-select: none;
+}
+
+/* HUD placeholder */
+.hud {
+    position: absolute;
+    top: 12px;
+    left: 12px;
+    font-size: 14px;
+    color: #333;
+}
+
+

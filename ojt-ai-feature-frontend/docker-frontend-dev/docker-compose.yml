@@ -1,0 +1,21 @@
+version: '3.8'
+
+services:
+  frontend-dev:
+    build:
+      context: ../
+      dockerfile: docker-frontend-dev/Dockerfile
+    image: frontend-dev
+    container_name: ai-frontend-dev
+    ports:
+      - "5173:5173"
+    volumes:
+      - ../workspace:/app
+    working_dir: /app
+    networks:
+      - default
+
+networks:
+  default:
+    name: docker-dev_default
+    external: true

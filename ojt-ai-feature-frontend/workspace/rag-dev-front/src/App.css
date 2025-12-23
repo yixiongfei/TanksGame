@@ -1,0 +1,126 @@
+.card {
+    /* 将之前的 720px 改为 850px 或 fit-content */
+    width: fit-content;
+    min-width: 840px;
+    margin: 40px auto;
+    padding: 20px;
+    background: linear-gradient(135deg,#041021 0%, #07142a 100%);
+    border-radius: 16px;
+    box-shadow: 0 12px 40px rgba(2,6,23,0.6), inset 0 1px 0 rgba(255,255,255,0.02);
+    color: #e6eef8;
+    text-align: center;
+}
+
+.title {
+    margin-bottom: 12px;
+    font-size: 24px;
+    letter-spacing: 1px;
+}
+
+.info {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 14px;
+}
+
+.info button {
+    background: #3b82f6;
+    border: none;
+    color: white;
+    padding: 6px 12px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.info button:hover {
+    background: #2563eb;
+}
+
+.canvas {
+    border-radius: 12px;
+    background: linear-gradient(180deg,#071029 0%, #02101a 100%);
+    border: 1px solid rgba(255,255,255,0.04);
+    display: block;
+    margin: 0 auto;
+    box-shadow: 0 8px 30px rgba(3,7,18,0.6);
+}
+
+.tip {
+    margin-top: 10px;
+    font-size: 13px;
+    opacity: 0.85;
+}
+
+.sidebar {
+    width: 200px;
+    padding: 16px;
+    background: linear-gradient(180deg,#071029 0%, #03101a 100%);
+    border-radius: 12px;
+    color: #dbeafe;
+    box-shadow: 0 8px 30px rgba(3,7,18,0.6);
+}
+
+.sidebar h3 {
+    margin: 0 0 8px 0;
+    font-size: 16px;
+}
+
+.sidebar input {
+    padding: 6px 8px;
+    border-radius: 6px;
+    border: 1px solid rgba(255,255,255,0.06);
+    background: rgba(255,255,255,0.02);
+    color: #e6eef8;
+    width: 100%;
+}
+
+.sidebar button {
+    padding: 6px 10px;
+    border-radius: 6px;
+    border: none;
+    background: #60a5fa;
+    color: #04204a;
+    cursor: pointer;
+}
+
+.sidebar button:hover { background: #3b82f6 }
+
+/* Leaderboard Styles */
+.leaderboard {
+    margin-top: 0;
+    padding: 16px;
+    background: linear-gradient(180deg, #071029 0%, #03101a 100%);
+    border-radius: 12px;
+    color: #dbeafe;
+    box-shadow: 0 8px 30px rgba(3, 7, 18, 0.6);
+}
+
+.leaderboard h3 {
+    margin: 0 0 12px 0;
+    font-size: 16px;
+    text-align: center;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    padding-bottom: 8px;
+}
+
+.leaderboard table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 13px;
+}
+
+.leaderboard th {
+    color: #94a3b8;
+    font-weight: 600;
+    padding-bottom: 8px;
+}
+
+.leaderboard td {
+    padding: 6px 0;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.leaderboard tr:last-child td {
+    border-bottom: none;
+}
